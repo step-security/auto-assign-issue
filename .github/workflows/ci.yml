@@ -34,7 +34,7 @@ jobs:
 
             - name: 'Install npm dependencies'
               if: steps.cache-npm.outputs.cache-hit != 'true'
-              run: HUSKY=0 npm ci
+              run: npm ci
 
             - name: 'Format'
               run: npm run prettier:verify
