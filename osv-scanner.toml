@@ -1,19 +1,19 @@
 [[IgnoredVulns]]
-id = "GHSA-2mjp-6q6p-2qxm"
-reason = "undici: HTTP smuggling requires untrusted intermediary; action only talks to GitHub API"
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "glob (dev-only): transitive via jest/test-exclude; no fixed release upstream, not shipped in dist"
 
 [[IgnoredVulns]]
-id = "GHSA-4992-7rv2-5pvq"
-reason = "undici: CRLF injection via upgrade option; not used by @actions/github or @actions/http-client"
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob (dev-only): transitive via jest/test-exclude; no fixed release upstream, not shipped in dist"
 
 [[IgnoredVulns]]
-id = "GHSA-g9mf-h72j-4rw9"
-reason = "undici: Fetch API decompression issue; action uses Octokit REST client not fetch()"
+id = "GHSA-qxr8-q827-836c"
+reason = "glob (dev-only): transitive via @jest/reporters; no fixed release upstream, not shipped in dist"
 
 [[IgnoredVulns]]
-id = "GHSA-v9p9-hfj2-hcw8"
-reason = "undici: WebSocket client exception; action does not use WebSockets"
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch (dev-only): transitive via jest/test-exclude; no fixed release upstream, not shipped in dist"
 
 [[IgnoredVulns]]
-id = "GHSA-vrm6-8vpv-qv8q"
-reason = "undici: WebSocket memory issue; action does not use WebSockets"
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch (dev-only): transitive via jest/test-exclude; no fixed release upstream, not shipped in dist"
